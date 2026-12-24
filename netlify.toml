@@ -1,0 +1,4 @@
+# Only the website folder is published. There is no build step.
+[build]
+  publish = "site"
+  command = ""
