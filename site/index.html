@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <!-- Published automatically from GitHub: every push to main goes live -->
-<title>Bradley Code websites</title>
+<title>One-page websites for small businesses, $150 flat | Bradley Code</title>
 <meta name="claude:search" content="Business website for Bradley Code, which builds one-page websites for any small business at a flat price. Visitors type what they do, pick a color, add a photo and see a mock homepage, then open four sample sites and send a ready-written message. Navy and white with real photographs. Also known as a web design landing page or freelancer site.">
 <meta name="description" content="One-page websites for any small business, $150 flat. See a free sample before you decide. Built by Preston Bradley in Kearney, Missouri.">
 <meta property="og:type" content="website">
@@ -63,7 +63,7 @@ nav .logo{margin-right:auto;font-weight:800;font-size:23px;letter-spacing:-.03em
 .sh b{display:flex;justify-content:space-between;gap:12px;font-size:20px;margin-top:18px}.sh b u{flex:none;font-size:17px;text-underline-offset:5px}.sh span{color:var(--s)}
 dialog{width:min(1240px,96vw);height:94vh;height:94dvh;max-width:none;max-height:none;padding:0;border:0;border-radius:10px;overflow:hidden;background:#dfe4ee}dialog[open]{display:flex;flex-direction:column}dialog::backdrop{background:#0e2148d9}
 .dh{display:flex;align-items:center;gap:8px;padding:8px 8px 8px 16px;background:var(--n);color:#fff}.dh b{margin-right:auto}
-.dh button{min-height:44px;padding:0 16px;border:1.5px solid #fff;border-radius:6px;background:none;color:#fff;font-weight:600;cursor:pointer}.dh button[aria-pressed=true],#vc{background:#fff;color:var(--n)}
+.dh button{min-height:44px;padding:0 16px;border:1.5px solid #fff;border-radius:6px;background:none;color:#fff;font-weight:600;cursor:pointer}.dh button[aria-pressed=true],#vl{background:#fff;color:var(--n)}
 #vf{flex:1;width:100%;border:0;background:#fff;margin:auto}.phn #vf{width:390px;max-width:100%}
 
 .pr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,90px);align-items:center}
@@ -81,6 +81,14 @@ footer{padding:28px var(--g);font-size:15px;color:var(--s)}footer summary{cursor
 p{text-wrap:pretty}
 /* room for the Netlify badge, so it never covers the last line */
 footer{padding-bottom:88px}
+.tool{grid-template-rows:auto 1fr}.tf{grid-row:1/3}.ta{margin-top:calc(16px - clamp(28px,4vw,56px))}.dh button{white-space:nowrap}#vl{margin-left:10px}.ta .btn{margin-top:18px}.mn span,.mt span{cursor:pointer}
+#re{margin-top:10px;padding:0;min-height:44px;border:0;background:none;font-weight:600;text-decoration:underline;text-underline-offset:4px;cursor:pointer}.ct .n{min-height:44px}
+.pr dl{margin-bottom:0}.pr dt{font-weight:700;color:#fff}.pr dd{margin:4px 0 18px;max-width:52ch;text-wrap:pretty}.pr dd:last-child{margin-bottom:0}
+.ab{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(28px,6vw,90px);align-items:center}.ab img{width:100%;height:auto;max-width:400px;border-radius:10px}.ab p{margin-top:18px;font-size:19px;max-width:52ch;color:var(--s)}
+@media(max-width:640px){.ab{grid-template-columns:minmax(0,1fr)}.ab img{aspect-ratio:1;object-fit:cover;object-position:50% 12%;max-width:none}}
+/* phones: the mock-up comes first and stays in view while you type */
+@media(max-width:860px){.tool{grid-template-rows:none}.tf{grid-row:auto}.tool .win{order:-1;position:sticky;top:8px;z-index:1}.tool:has(.mh.has) .win{position:static}.ta{margin-top:-20px}.tool input{scroll-margin-top:330px}}
+@media(max-width:640px){.mf{display:none}.tool .mh{min-height:0}.tool .mt{padding-block:22px}.mi{min-height:180px}.ta .btn{width:100%}#vl,#vc{padding:0 11px;font-size:15px}#vl{margin-left:0}.dh{padding-left:12px}.dh b{font-size:15px;line-height:1.2}}
 </style>
 </head>
 <body>
@@ -98,21 +106,19 @@ footer{padding-bottom:88px}
   <h2>See your business as a website</h2>
   <p class="lead">Shop, service, food truck, church, club or side job: type it in and look.</p>
   <div class="tool">
-    <div>
+    <div class="tf">
       <div class="f"><label class="l" for="biz">Business name</label><input id="biz" type="text" maxlength="40" autocomplete="organization" placeholder="Your business name"></div>
-      <div class="f"><label class="l" for="what">What you do</label><input id="what" type="text" maxlength="44" autocomplete="off" placeholder="Dog grooming, tax help, catering"></div>
+      <div class="f"><label class="l" for="what">What you do</label><input id="what" type="text" maxlength="60" autocomplete="off" placeholder="Dog grooming, tax help, catering"></div>
       <div class="f"><label class="l" for="town">Town</label><input id="town" type="text" maxlength="28" autocomplete="address-level2" placeholder="Your town"></div>
       <fieldset class="f"><legend>Color</legend><div class="sw" id="sw"></div></fieldset>
       <div class="f"><div class="ph"><label class="btn o up">Add a photo<input id="pic" type="file" accept="image/*"></label><button class="btn o" id="rm" type="button" hidden>Remove photo</button></div><p class="sm">Your photo stays on your device.</p></div>
     </div>
-    <div>
-      <div class="win"><div class="bar"><i></i><i></i><i></i></div><div class="ms" id="ms" role="img">
+    <div class="win"><div class="bar"><i></i><i></i><i></i></div><div class="ms" id="ms" role="img">
         <div class="mn"><b id="mN"></b><span>Call us</span></div>
         <div class="mh" id="mh"><div class="mt"><strong id="mH"></strong><em>Call or send a message to get started.</em><span>Get in touch</span></div><div class="mi" id="mi" hidden><img id="mI" alt=""></div></div>
         <div class="mf"><div><b>Services</b>What you offer and what it costs</div><div><b>Hours</b>When you're open or available</div><div><b>Find us</b>Your address or service area</div></div>
       </div></div>
-      <p class="sm" id="cap"></p>
-    </div>
+    <div class="ta"><p class="sm" id="cap"></p><a class="btn" href="#contact">Get my free sample</a></div>
   </div>
 </div></section>
 
@@ -122,50 +128,64 @@ footer{padding-bottom:88px}
   <div class="ex" id="ex"></div>
 </div></section>
 
+<section class="band" style="padding-top:0"><div class="in"><h2>How it works</h2>
+  <ol class="st"><li><h3>Tell me about your business</h3><p>Send your name, what you do and a few photos if you have them.</p></li><li><h3>Look at your free sample</h3><p>I make a sample homepage for you within a week. Then you decide.</p></li><li><h3>Go live</h3><p>If you like it, I finish the site and help you put it online.</p></li></ol>
+</div></section>
+
 <section class="band navy" id="price"><div class="in pr">
   <div><h2>One flat price</h2><div class="big">$150</div><p style="font-size:19px;max-width:36ch">No monthly fee from me. If you don't like the free sample, you owe nothing.</p></div>
   <div><ul><li>A one-page website made for your business</li><li>Easy to read on phones and computers</li><li>Your services, area, hours and photos</li><li>Tap-to-call button and your email</li><li>Help getting it online</li></ul>
-  <p class="x">Your web address and hosting cost extra. You pay those companies directly, and I'll walk you through setting them up.</p></div>
+  <dl class="x"><dt>What costs extra</dt><dd>A .com web address is usually $10 to $25 a year. Hosting for a one-page site can be free. You pay those companies directly, and I'll walk you through it.</dd><dt>Changes later</dt><dd>Small changes, like hours, wording or photos, are free for 30 days after your site goes live. After that, they're $25 each time.</dd></dl></div>
 </div></section>
 
-<section class="band"><div class="in"><h2>How it works</h2>
-  <ol class="st"><li><h3>Tell me about your business</h3><p>Send your name, what you do and a few photos if you have them.</p></li><li><h3>Look at your free sample</h3><p>I make a sample homepage for you. Then you decide.</p></li><li><h3>Go live</h3><p>If you like it, I finish the site and help you put it online.</p></li></ol>
+<section class="band" id="about"><div class="in ab">
+  <img src="img/preston.jpg" width="880" height="1100" alt="Preston Bradley" loading="lazy">
+  <div><h2>Hi, I'm Preston</h2>
+    <p>Bradley Code is me, Preston Bradley, in Kearney, Missouri. When you call or text, you're talking to the person who builds your website.</p>
+    <p>I keep it simple: one page, one flat price, and a free sample first so you know what you're getting.</p></div>
 </div></section>
 
 <section class="band navy" id="contact"><div class="in ct">
   <div><h2>Want to see yours?</h2><p style="margin-top:14px;font-size:19px">Call or text me, or send the message I've started for you.</p>
     <a class="n" href="tel:+16605415986">660-541-5986</a><br><a class="e" href="mailto:prestonbradley09415@gmail.com">prestonbradley09415@gmail.com</a></div>
-  <div class="card"><label class="l" for="msg">Your message</label><textarea id="msg" rows="5"></textarea>
+  <div class="card"><label class="l" for="msg">Your message</label><textarea id="msg" rows="5"></textarea><button id="re" type="button" hidden>Use my latest details</button><p class="sm" id="pn" hidden>Your photo isn't in this message. Attach it before you send.</p>
     <div class="go"><a class="btn" id="sms" href="sms:+16605415986">Text it</a><a class="btn o" id="mail" href="mailto:prestonbradley09415@gmail.com">Email it</a><button class="btn o" id="copy" type="button">Copy it</button></div><p id="cs" role="status"></p></div>
 </div></section>
 </main>
 <footer><div class="in"><div class="r"><b>Bradley Code</b><span>Kearney, Missouri</span></div><details><summary>Photo credits</summary><p><a href="https://www.flickr.com/photos/24329615@N07/16432886156">Iceland Adventure 2014</a> by Sidney SL Lam; <a href="https://www.flickr.com/photos/uniform-studio/4301333771">bread!</a> by Martha W McQuade; <a href="https://www.flickr.com/photos/34338566@N08/3189698720">Choux pastry buns</a> by Two Helmets Cooking; <a href="https://www.flickr.com/photos/bgreenlee/2063399935">Challah</a> by Brad Greenlee; <a href="https://www.flickr.com/photos/palander/12923118795">Kitchen</a> by petter palander; <a href="https://www.flickr.com/photos/kevint3141/6976192035">DSC_0947</a> by kevint3141; <a href="https://www.flickr.com/photos/patio/7249371328">forye</a> by Patty Ho; <a href="https://www.flickr.com/photos/mattwieve/13917318906">Lauren&#x27;s Arrangement for Sisterhood Conference</a> by Matt Wiebe; <a href="https://www.flickr.com/photos/_-o-_/8402455749">Flower Bouquet</a> by Thomas; <a href="https://www.flickr.com/photos/saiberiac/3463056134">white roses</a> by Kate Fries; <a href="https://www.flickr.com/photos/katefisher/15727484465/">My office</a> by Kate Fisher; <a href="https://www.flickr.com/photos/53272102@N06/14456853260">Gym</a> by Abhijit Bhaduri; <a href="https://www.flickr.com/photos/92902289@N06/8511767685">Billesley Indoor Tennis Centre</a> by BCC Leisure Centres. <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, cropped.</p></details></div></footer>
-<dialog id="view" aria-labelledby="vn"><div class="dh"><b id="vn"></b><button class="sz" type="button" id="vd" aria-pressed="true">Computer</button><button class="sz" type="button" id="vp" aria-pressed="false">Phone</button><button type="button" id="vc">Close</button></div><iframe id="vf" title="Sample website"></iframe></dialog>
+<dialog id="view" aria-labelledby="vn"><div class="dh"><b id="vn"></b><button class="sz" type="button" id="vd" aria-pressed="true">Computer</button><button class="sz" type="button" id="vp" aria-pressed="false">Phone</button><button type="button" id="vl">Get one like this</button><button type="button" id="vc">Close</button></div><iframe id="vf" title="Sample website"></iframe></dialog>
 <script>
 {
 const $=i=>document.getElementById(i);
 const C=[['Navy','#0e2148'],['Blue','#1f5fbf'],['Green','#24573f'],['Burgundy','#7a1f2b'],['Plum','#5a2a63'],['Black','#1a1a1a']];
 $('sw').innerHTML=C.map(([n,c],i)=>`<label title="${n}"><input type="radio" name="col" id="c-${n}" value="${c}" aria-label="${n}"${i==0?' checked':''}><span style="background:${c}"></span></label>`).join('');
-let edited=false,url='';
+let edited=false,url='',color='',liked='',auto='';
+const F=['biz','what','town'],K='bradley-code';
+const save=()=>{try{sessionStorage.setItem(K,JSON.stringify({f:F.map(i=>$(i).value),color,liked,m:edited?$('msg').value:null}))}catch{}};
+try{const s=JSON.parse(sessionStorage.getItem(K));if(s){F.forEach((i,k)=>$(i).value=s.f[k]||'');color=s.color;liked=s.liked;if(color)$('c-'+color).checked=true;if(s.m!==null){edited=true;$('msg').value=s.m}}}catch{}
 const links=()=>{const m=encodeURIComponent($('msg').value);$('sms').href='sms:+16605415986?&body='+m;$('mail').href='mailto:prestonbradley09415@gmail.com?subject=Free%20sample%20website&body='+m};
-const draw=()=>{const n=$('biz').value.trim(),w=$('what').value.trim(),t=$('town').value.trim(),x=!n&&!w&&!t;
+const sync=()=>{$('re').hidden=!edited||$('msg').value===auto;save()};
+const draw=()=>{const n=$('biz').value.trim(),w=$('what').value.trim().replace(/^(we|i)\s+(do|offer|provide)\s+/i,''),t=$('town').value.trim(),x=!n&&!w&&!t;
  $('mN').textContent=x?'Muddy Paws Grooming':n||'Your Business Name';
  $('mH').textContent=x?'Dog grooming in Kearney':(w?w[0].toUpperCase()+w.slice(1):'What you do')+' in '+(t||'your town');
  $('cap').textContent=x?'This one is a made-up example. Type in your business to see yours.':'This is a quick mock-up. I design your real one around your business.';
  $('ms').style.setProperty('--c',document.querySelector('[name=col]:checked').value);
  $('ms').setAttribute('aria-label',`Mock homepage for ${x?'a made-up example, Muddy Paws Grooming':n||'your business'}: ${$('mH').textContent}`);
- if(!edited)$('msg').value=`Hi Preston, ${n?`my business is ${n}${t?' in '+t:''}`:'I have a small business'+(t?' in '+t:'')}.${w?` What we do: ${w}.`:''} I'd like to see a free sample website.`;
+ auto=[`Hi Preston, ${n?`my business is ${n}${t?' in '+t:''}`:'I have a small business'+(t?' in '+t:'')}.`,w&&`What we do: ${w}.`,color&&`Color I like: ${color.toLowerCase()}.`,liked&&`I like the ${liked} sample.`,url&&'I have a photo to send you.',"I'd like to see a free sample website."].filter(Boolean).join(' ');
+ if(!edited)$('msg').value=auto;$('pn').hidden=!url;sync();
  links()};
-for(const i of['biz','what','town'])$(i).addEventListener('input',draw);$('sw').addEventListener('change',draw);
-$('msg').addEventListener('input',()=>{edited=true;links()});draw();
-const pic=f=>{if(url)URL.revokeObjectURL(url);url=f?URL.createObjectURL(f):'';if(url)$('mI').src=url;else $('mI').removeAttribute('src');$('mi').hidden=$('rm').hidden=!url;$('mh').classList.toggle('has',!!url)};
+for(const i of['biz','what','town'])$(i).addEventListener('input',draw);$('sw').addEventListener('change',e=>{color=e.target.id.slice(2);draw()});
+$('re').addEventListener('click',()=>{edited=false;draw();$('msg').focus()});
+$('ms').addEventListener('click',e=>{if(e.target.matches('.mn span,.mt span'))$('contact').scrollIntoView()});
+$('msg').addEventListener('input',()=>{edited=true;links();sync()});draw();
+const pic=f=>{if(url)URL.revokeObjectURL(url);url=f?URL.createObjectURL(f):'';if(url)$('mI').src=url;else $('mI').removeAttribute('src');$('mi').hidden=$('rm').hidden=!url;$('mh').classList.toggle('has',!!url);draw()};
 $('pic').addEventListener('change',e=>{const f=e.target.files[0];if(f)pic(f)});$('rm').addEventListener('click',()=>{$('pic').value='';pic()});$('mI').addEventListener('error',()=>{if(url)pic()});
-$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('msg').value);$('cs').textContent='Copied. Paste it in a text to 660-541-5986.'}catch{$('msg').select();$('cs').textContent='Press and hold the message to copy it.'}});
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('msg').value);$('cs').textContent='Copied. Paste it in a text to 660-541-5986.'}catch{$('msg').select();$('cs').textContent='The message is selected. Copy it from the box above.'}});
 const S=[['bakery','Butterwick Bakery','A food business'],['kitchen','Hadley Square Kitchens','A home service'],['flowers','Marrowbell Flowers','A local shop'],['gym','Steadfast Row Gym','A membership business']];
 $('ex').innerHTML=S.map(([f,n,d])=>`<button class="sh" type="button" data-f="${f}"><img class="d" src="img/${f}.jpg" width="1680" height="1120" alt="" loading="lazy"><b>${n} <u>Open</u></b><span>${d}</span></button>`).join('');
 const d=$('view'),size=p=>{d.classList.toggle('phn',p);$('vp').setAttribute('aria-pressed',p);$('vd').setAttribute('aria-pressed',!p)};
 $('ex').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b)return;$('vn').textContent=S.find(s=>s[0]===b.dataset.f)[1];$('vf').src=b.dataset.f+'.html';size(false);d.showModal()});
-$('vd').addEventListener('click',()=>size(false));$('vp').addEventListener('click',()=>size(true));$('vc').addEventListener('click',()=>d.close());d.addEventListener('click',e=>{if(e.target===d)d.close()});
+$('vd').addEventListener('click',()=>size(false));$('vp').addEventListener('click',()=>size(true));$('vc').addEventListener('click',()=>d.close());$('vl').addEventListener('click',()=>{liked=$('vn').textContent;draw();d.close();$('contact').scrollIntoView()});d.addEventListener('click',e=>{if(e.target===d)d.close()});
 }
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
